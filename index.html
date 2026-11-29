@@ -81,10 +81,10 @@
             <div class="hero__descr">
                 <h1 class="hero__title">Стать информационным партнёром</h1>
                 <p class="hero__text">
-                    Ресурсный центр «Обычное дело» приглашает к информационному 
+                    Ресурсный центр «Обычное дело»<br class="mobile390__only"> приглашает к информационному 
                     партнёрству СМИ, блогеров, авторов и редакторов тематических площадок, 
                     сообщества и группы в социальных сетях, информационные порталы, подкасты 
-                    и другие медиа и организации, которым близки наши ценности и темы.
+                    и другие медиа<br class="mobile390__only"> и организации, которым близки наши ценности и темы.
                 </p>
             </div>
             <article class="hero__content">
@@ -224,16 +224,11 @@
                 </div>
             </div>
         </section>
-        <a href="#top" class="up__btn">
+        <button class="up__btn">
             <svg width="5" height="20" viewBox="0 0 5 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M2.5 -0.00195263L5 2.49805L3 2.49805L3 19.6016L2 19.6016L2 2.49805L3.29104e-06 2.49805L2.5 -0.00195263Z" fill="#422223"/>
             </svg>
-        </a>
-        <a href="#mobile__top" class="up__btn-mobile">
-            <svg width="5" height="20" viewBox="0 0 5 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M2.5 -0.00195263L5 2.49805L3 2.49805L3 19.6016L2 19.6016L2 2.49805L3.29104e-06 2.49805L2.5 -0.00195263Z" fill="#422223"/>
-            </svg>
-        </a>
+        </button>
     </main>
     <footer class="footer">
         <div class="footer__content">
@@ -429,5 +424,16 @@
         <li class="iPad__footer-list-item"><a class="iPad__footer-link" href="#">Политика обработки персональных данных</a></li>
     </ul>
     <span class="iPad__footer-copyright">© 2026 АНО «Ресурсный центр «Обычное дело»</span>
+    <script>
+        const up = document.querySelector('.up__btn');
+
+        up.addEventListener('click', (event) => {
+            event.preventDefault();
+
+            window.scrollTo({
+                top: 0
+            })
+        })
+    </script>
 </body>
 </html>

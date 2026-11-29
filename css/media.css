@@ -100,7 +100,7 @@
     
     .hero__content-pics {
         flex: 0 0 306px;
-        height: 294px;
+        height: 282px;
     }
 
     .hero__content-imgFirst {
@@ -189,20 +189,6 @@
         gap: 24px;
     }
 
-    .up__btn {
-        display: none;
-    }
-
-    .up__btn-mobile {
-        display: initial;
-        background-color: var(--yellow);
-        padding: 14px 21px;
-        position: fixed;
-        right: 40px;
-        bottom: 40px;
-        z-index: 10;
-    }
-
     .footer {
         max-width: 1180px;
         width: 100%;
@@ -272,17 +258,11 @@
         flex-shrink: 0;
     }
 
-    .hero__content-title {
-        max-width: 620px;
-        width: 100%;
-    }
+    .hero__content-title { width: 100%; }
 
     .tablet__only { display: none; }
 
-    .hero__content-text {
-        max-width: 660px;
-        width: 100%;
-    }
+    .hero__content-text { width: 100%; }
 
     .iPad__only { display: initial; }
 
@@ -449,6 +429,7 @@
 
     .hero__title {
         font-size: 19px;
+        text-align: left;
     }
 
     .hero__text {
@@ -516,6 +497,7 @@
 
     .advantages__title {
         font-size: 16px;
+        text-align: left;
     }
 
     .advantages__text {
@@ -609,12 +591,12 @@
 
     .reason__text {
         width: 100%;
-        font-size: 18px;
-    }
-
-    .textTwo {
         font-size: 16px;
     }
+
+    /* .textTwo {
+        font-size: 16px;
+    } */
 
     .picsTwo {
         flex: 0 0 458px;
@@ -641,6 +623,10 @@
         left: 116px;
         top: 216px;
     }
+
+    /* .up__btn {
+        right: 30px;
+    } */
 
     .iPad__footer-container {
         flex-wrap: wrap;

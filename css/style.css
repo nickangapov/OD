@@ -424,15 +424,13 @@ html {
 
 .up__btn {
     background-color: var(--yellow);
-    /* max-width: 48px;
-    max-height: 48px;
-    width: 100%;
-    height: 100%; */
+    border: none;
     padding: 14px 21px;
     position: fixed;
     right: 40px;
     bottom: 40px;
     z-index: 10;
+    cursor: pointer;
 }
 
 .up__btn-mobile {
@@ -601,5 +599,4 @@ address {
 
 .iPad__footer-list, .iPad__footer-copyright {
     display: none;
-}
 }
